@@ -1,0 +1,12 @@
+H2-Nufern 20-400-GDF:Nufern 20-400-GDF:H2-Nufern 15-130-GDF:Nufern 15-130-GDF
+388
+10
+100
+9
+27
+1013
+1023
+0.05
+-80
+0
+d:\results\
